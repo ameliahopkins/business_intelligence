@@ -98,3 +98,9 @@ This application was developed for **ISA 401** at **Miami University**. The poli
 3) North Linden has a median price per person of $32.55 for qualifying family sized entire homes, making it the lowest priced Columbus neighborhood among those with at least 20 qualifying listings.
 4) The top 10% of Columbus listings earn 36.1% of the city's estimated revenue, showing that a relatively small group of listing accounts for over 1/3 of estimated revenue
 5) Chicago has 267 listings with no availability data, the most of the three cities and more than half of the 456 listings missing availability data overall.
+
+## Skills Used in the Oxford Rental Analysis
+- Web scraping in R
+- Retrieving data from the HUD API
+- PDF and LLM-assisted text extraction
+- Combining and validating datasets in R
